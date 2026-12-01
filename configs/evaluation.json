@@ -1,0 +1,34 @@
+{
+  "general": {
+    "gsm8k": "gsm8k::olmo3:n8:v2",
+    "minerva_math": "minerva_math::olmes:n4:v2",
+    "math500": "minerva_math_500::olmo3:n32:v2",
+    "humaneval": "codex_humaneval:3shot::olmo3:n32:v2",
+    "mbpp": "mbpp:3shot::olmo3:n32:v2",
+    "mmlu": "mmlu:mc::olmes",
+    "mmlu_pro": "mmlu_pro:mc::olmo3:heldout",
+    "bbh": "bbh:cot::olmo3:heldout",
+    "hellaswag": "hellaswag:rc::xlarge",
+    "arc_challenge": "arc_challenge:mc::xlarge",
+    "winogrande": "winogrande:rc::xlarge",
+    "drop": "drop::xlarge"
+  },
+  "ruler_lengths": [
+    4096,
+    8192,
+    16384,
+    32768,
+    65536,
+    131072,
+    262144,
+    524288
+  ],
+  "helmet_lengths": [
+    8192,
+    16384,
+    32768,
+    65536,
+    131072,
+    262144
+  ]
+}

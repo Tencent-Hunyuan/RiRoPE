@@ -1,0 +1,4465 @@
+{
+  "gsm8k::olmo3:n8:v2": {
+    "task_name": "gsm8k",
+    "split": "test",
+    "primary_metric": "pass_at_1",
+    "num_shots": 8,
+    "fewshot_source": "STD:GSM8k",
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "do_sample": true,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "stop_sequences": [
+        "Question:",
+        "</s>",
+        "<|im_end|>"
+      ],
+      "repeats": 8
+    },
+    "metric_kwargs": {
+      "pass_at_ks": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "maj_at_ks": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "answer_format_correct_cutoff": 0.4
+    }
+  },
+  "minerva_math_algebra::olmes:n4:v2": {
+    "task_name": "minerva_math_algebra",
+    "split": "test",
+    "primary_metric": "pass_at_1",
+    "num_shots": 4,
+    "fewshot_source": "Minerva:MATH:fixed",
+    "generation_kwargs": {
+      "max_gen_toks": 1024,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "\n\n"
+      ],
+      "repeats": 4
+    },
+    "metric_kwargs": {
+      "pass_at_ks": [
+        1,
+        2,
+        4
+      ],
+      "maj_at_ks": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "minerva_math_counting_and_probability::olmes:n4:v2": {
+    "task_name": "minerva_math_counting_and_probability",
+    "split": "test",
+    "primary_metric": "pass_at_1",
+    "num_shots": 4,
+    "fewshot_source": "Minerva:MATH:fixed",
+    "generation_kwargs": {
+      "max_gen_toks": 1024,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "\n\n"
+      ],
+      "repeats": 4
+    },
+    "metric_kwargs": {
+      "pass_at_ks": [
+        1,
+        2,
+        4
+      ],
+      "maj_at_ks": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "minerva_math_geometry::olmes:n4:v2": {
+    "task_name": "minerva_math_geometry",
+    "split": "test",
+    "primary_metric": "pass_at_1",
+    "num_shots": 4,
+    "fewshot_source": "Minerva:MATH:fixed",
+    "generation_kwargs": {
+      "max_gen_toks": 1024,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "\n\n"
+      ],
+      "repeats": 4
+    },
+    "metric_kwargs": {
+      "pass_at_ks": [
+        1,
+        2,
+        4
+      ],
+      "maj_at_ks": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "minerva_math_intermediate_algebra::olmes:n4:v2": {
+    "task_name": "minerva_math_intermediate_algebra",
+    "split": "test",
+    "primary_metric": "pass_at_1",
+    "num_shots": 4,
+    "fewshot_source": "Minerva:MATH:fixed",
+    "generation_kwargs": {
+      "max_gen_toks": 1024,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "\n\n"
+      ],
+      "repeats": 4
+    },
+    "metric_kwargs": {
+      "pass_at_ks": [
+        1,
+        2,
+        4
+      ],
+      "maj_at_ks": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "minerva_math_number_theory::olmes:n4:v2": {
+    "task_name": "minerva_math_number_theory",
+    "split": "test",
+    "primary_metric": "pass_at_1",
+    "num_shots": 4,
+    "fewshot_source": "Minerva:MATH:fixed",
+    "generation_kwargs": {
+      "max_gen_toks": 1024,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "\n\n"
+      ],
+      "repeats": 4
+    },
+    "metric_kwargs": {
+      "pass_at_ks": [
+        1,
+        2,
+        4
+      ],
+      "maj_at_ks": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "minerva_math_prealgebra::olmes:n4:v2": {
+    "task_name": "minerva_math_prealgebra",
+    "split": "test",
+    "primary_metric": "pass_at_1",
+    "num_shots": 4,
+    "fewshot_source": "Minerva:MATH:fixed",
+    "generation_kwargs": {
+      "max_gen_toks": 1024,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "\n\n"
+      ],
+      "repeats": 4
+    },
+    "metric_kwargs": {
+      "pass_at_ks": [
+        1,
+        2,
+        4
+      ],
+      "maj_at_ks": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "minerva_math_precalculus::olmes:n4:v2": {
+    "task_name": "minerva_math_precalculus",
+    "split": "test",
+    "primary_metric": "pass_at_1",
+    "num_shots": 4,
+    "fewshot_source": "Minerva:MATH:fixed",
+    "generation_kwargs": {
+      "max_gen_toks": 1024,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "\n\n"
+      ],
+      "repeats": 4
+    },
+    "metric_kwargs": {
+      "pass_at_ks": [
+        1,
+        2,
+        4
+      ],
+      "maj_at_ks": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "minerva_math_500::olmo3:n32:v2": {
+    "task_name": "minerva_math_500",
+    "primary_metric": "pass_at_1",
+    "split": "test",
+    "num_shots": 4,
+    "fewshot_source": "Minerva:MATH:fixed",
+    "generation_kwargs": {
+      "max_gen_toks": 1024,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "\n\n"
+      ],
+      "repeats": 32
+    },
+    "metric_kwargs": {
+      "pass_at_ks": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "maj_at_ks": [
+        1,
+        4,
+        8,
+        16,
+        32
+      ]
+    }
+  },
+  "codex_humaneval:3shot::olmo3:n32:v2": {
+    "task_name": "codex_humaneval",
+    "primary_metric": "pass_at_1",
+    "metric_kwargs": {
+      "pass_at_ks": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "n_exe_workers": 40,
+      "rich_exec_info": true
+    },
+    "context_kwargs": {
+      "prompt_variant": "olmo3",
+      "answer_prefix": ""
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 1024,
+      "do_sample": true,
+      "top_p": 0.6,
+      "temperature": 0.6,
+      "stop_sequences": [
+        "\nclass",
+        "\nif",
+        "\nprint",
+        "\n#",
+        "\n```",
+        "\n```\n\n",
+        "<|eot_id|>"
+      ],
+      "repeats": 32
+    },
+    "num_shots": 3
+  },
+  "mbpp:3shot::olmo3:n32:v2": {
+    "task_name": "mbpp",
+    "primary_metric": "pass_at_1",
+    "generation_kwargs": {
+      "stop_sequences": [
+        "```",
+        "\n\"\"\"",
+        "\nassert",
+        "\n#"
+      ],
+      "do_sample": true,
+      "top_p": 0.6,
+      "temperature": 0.6,
+      "repeats": 32
+    },
+    "use_chat_format": false,
+    "context_kwargs": {
+      "prompt_variant": "evalplus"
+    },
+    "metric_kwargs": {
+      "pass_at_ks": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "n_exe_workers": 40,
+      "rich_exec_info": true
+    },
+    "compute_gold_bpb": true,
+    "num_shots": 3
+  },
+  "mmlu_abstract_algebra:mc::olmes": {
+    "task_name": "mmlu_abstract_algebra:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_astronomy:mc::olmes": {
+    "task_name": "mmlu_astronomy:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_college_biology:mc::olmes": {
+    "task_name": "mmlu_college_biology:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_college_chemistry:mc::olmes": {
+    "task_name": "mmlu_college_chemistry:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_college_computer_science:mc::olmes": {
+    "task_name": "mmlu_college_computer_science:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_college_mathematics:mc::olmes": {
+    "task_name": "mmlu_college_mathematics:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_college_physics:mc::olmes": {
+    "task_name": "mmlu_college_physics:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_computer_security:mc::olmes": {
+    "task_name": "mmlu_computer_security:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_conceptual_physics:mc::olmes": {
+    "task_name": "mmlu_conceptual_physics:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_electrical_engineering:mc::olmes": {
+    "task_name": "mmlu_electrical_engineering:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_elementary_mathematics:mc::olmes": {
+    "task_name": "mmlu_elementary_mathematics:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_high_school_biology:mc::olmes": {
+    "task_name": "mmlu_high_school_biology:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_high_school_chemistry:mc::olmes": {
+    "task_name": "mmlu_high_school_chemistry:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_high_school_computer_science:mc::olmes": {
+    "task_name": "mmlu_high_school_computer_science:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_high_school_mathematics:mc::olmes": {
+    "task_name": "mmlu_high_school_mathematics:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_high_school_physics:mc::olmes": {
+    "task_name": "mmlu_high_school_physics:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_high_school_statistics:mc::olmes": {
+    "task_name": "mmlu_high_school_statistics:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_machine_learning:mc::olmes": {
+    "task_name": "mmlu_machine_learning:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_formal_logic:mc::olmes": {
+    "task_name": "mmlu_formal_logic:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_high_school_european_history:mc::olmes": {
+    "task_name": "mmlu_high_school_european_history:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_high_school_us_history:mc::olmes": {
+    "task_name": "mmlu_high_school_us_history:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_high_school_world_history:mc::olmes": {
+    "task_name": "mmlu_high_school_world_history:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_international_law:mc::olmes": {
+    "task_name": "mmlu_international_law:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_jurisprudence:mc::olmes": {
+    "task_name": "mmlu_jurisprudence:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_logical_fallacies:mc::olmes": {
+    "task_name": "mmlu_logical_fallacies:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_moral_disputes:mc::olmes": {
+    "task_name": "mmlu_moral_disputes:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_moral_scenarios:mc::olmes": {
+    "task_name": "mmlu_moral_scenarios:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_philosophy:mc::olmes": {
+    "task_name": "mmlu_philosophy:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_prehistory:mc::olmes": {
+    "task_name": "mmlu_prehistory:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_professional_law:mc::olmes": {
+    "task_name": "mmlu_professional_law:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_world_religions:mc::olmes": {
+    "task_name": "mmlu_world_religions:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_econometrics:mc::olmes": {
+    "task_name": "mmlu_econometrics:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_high_school_geography:mc::olmes": {
+    "task_name": "mmlu_high_school_geography:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_high_school_government_and_politics:mc::olmes": {
+    "task_name": "mmlu_high_school_government_and_politics:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_high_school_macroeconomics:mc::olmes": {
+    "task_name": "mmlu_high_school_macroeconomics:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_high_school_microeconomics:mc::olmes": {
+    "task_name": "mmlu_high_school_microeconomics:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_high_school_psychology:mc::olmes": {
+    "task_name": "mmlu_high_school_psychology:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_human_sexuality:mc::olmes": {
+    "task_name": "mmlu_human_sexuality:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_professional_psychology:mc::olmes": {
+    "task_name": "mmlu_professional_psychology:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_public_relations:mc::olmes": {
+    "task_name": "mmlu_public_relations:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_security_studies:mc::olmes": {
+    "task_name": "mmlu_security_studies:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_sociology:mc::olmes": {
+    "task_name": "mmlu_sociology:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_us_foreign_policy:mc::olmes": {
+    "task_name": "mmlu_us_foreign_policy:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_anatomy:mc::olmes": {
+    "task_name": "mmlu_anatomy:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_business_ethics:mc::olmes": {
+    "task_name": "mmlu_business_ethics:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_clinical_knowledge:mc::olmes": {
+    "task_name": "mmlu_clinical_knowledge:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_college_medicine:mc::olmes": {
+    "task_name": "mmlu_college_medicine:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_global_facts:mc::olmes": {
+    "task_name": "mmlu_global_facts:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_human_aging:mc::olmes": {
+    "task_name": "mmlu_human_aging:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_management:mc::olmes": {
+    "task_name": "mmlu_management:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_marketing:mc::olmes": {
+    "task_name": "mmlu_marketing:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_medical_genetics:mc::olmes": {
+    "task_name": "mmlu_medical_genetics:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_miscellaneous:mc::olmes": {
+    "task_name": "mmlu_miscellaneous:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_nutrition:mc::olmes": {
+    "task_name": "mmlu_nutrition:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_professional_accounting:mc::olmes": {
+    "task_name": "mmlu_professional_accounting:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_professional_medicine:mc::olmes": {
+    "task_name": "mmlu_professional_medicine:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_virology:mc::olmes": {
+    "task_name": "mmlu_virology:mc",
+    "split": "test",
+    "num_shots": 5,
+    "primary_metric": "acc_raw",
+    "metadata": {
+      "regimes": [
+        "OLMES-v0.1"
+      ]
+    }
+  },
+  "mmlu_pro_math:mc::none": {
+    "task_name": "mmlu_pro_math",
+    "split": "test",
+    "num_shots": 5,
+    "metadata": {
+      "regimes": []
+    }
+  },
+  "mmlu_pro_health:mc::none": {
+    "task_name": "mmlu_pro_health",
+    "split": "test",
+    "num_shots": 5,
+    "metadata": {
+      "regimes": []
+    }
+  },
+  "mmlu_pro_physics:mc::none": {
+    "task_name": "mmlu_pro_physics",
+    "split": "test",
+    "num_shots": 5,
+    "metadata": {
+      "regimes": []
+    }
+  },
+  "mmlu_pro_business:mc::none": {
+    "task_name": "mmlu_pro_business",
+    "split": "test",
+    "num_shots": 5,
+    "metadata": {
+      "regimes": []
+    }
+  },
+  "mmlu_pro_biology:mc::none": {
+    "task_name": "mmlu_pro_biology",
+    "split": "test",
+    "num_shots": 5,
+    "metadata": {
+      "regimes": []
+    }
+  },
+  "mmlu_pro_chemistry:mc::none": {
+    "task_name": "mmlu_pro_chemistry",
+    "split": "test",
+    "num_shots": 5,
+    "metadata": {
+      "regimes": []
+    }
+  },
+  "mmlu_pro_computer science:mc::none": {
+    "task_name": "mmlu_pro_computer science",
+    "split": "test",
+    "num_shots": 5,
+    "metadata": {
+      "regimes": []
+    }
+  },
+  "mmlu_pro_economics:mc::none": {
+    "task_name": "mmlu_pro_economics",
+    "split": "test",
+    "num_shots": 5,
+    "metadata": {
+      "regimes": []
+    }
+  },
+  "mmlu_pro_engineering:mc::none": {
+    "task_name": "mmlu_pro_engineering",
+    "split": "test",
+    "num_shots": 5,
+    "metadata": {
+      "regimes": []
+    }
+  },
+  "mmlu_pro_philosophy:mc::none": {
+    "task_name": "mmlu_pro_philosophy",
+    "split": "test",
+    "num_shots": 5,
+    "metadata": {
+      "regimes": []
+    }
+  },
+  "mmlu_pro_other:mc::none": {
+    "task_name": "mmlu_pro_other",
+    "split": "test",
+    "num_shots": 5,
+    "metadata": {
+      "regimes": []
+    }
+  },
+  "mmlu_pro_history:mc::none": {
+    "task_name": "mmlu_pro_history",
+    "split": "test",
+    "num_shots": 5,
+    "metadata": {
+      "regimes": []
+    }
+  },
+  "mmlu_pro_psychology:mc::none": {
+    "task_name": "mmlu_pro_psychology",
+    "split": "test",
+    "num_shots": 5,
+    "metadata": {
+      "regimes": []
+    }
+  },
+  "mmlu_pro_law:mc::none": {
+    "task_name": "mmlu_pro_law",
+    "split": "test",
+    "num_shots": 5,
+    "metadata": {
+      "regimes": []
+    }
+  },
+  "bbh_boolean_expressions:cot::olmo3:heldout": {
+    "task_name": "bbh_boolean_expressions",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_causal_judgement:cot::olmo3:heldout": {
+    "task_name": "bbh_causal_judgement",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_date_understanding:cot::olmo3:heldout": {
+    "task_name": "bbh_date_understanding",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_disambiguation_qa:cot::olmo3:heldout": {
+    "task_name": "bbh_disambiguation_qa",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_dyck_languages:cot::olmo3:heldout": {
+    "task_name": "bbh_dyck_languages",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_formal_fallacies:cot::olmo3:heldout": {
+    "task_name": "bbh_formal_fallacies",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_geometric_shapes:cot::olmo3:heldout": {
+    "task_name": "bbh_geometric_shapes",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_hyperbaton:cot::olmo3:heldout": {
+    "task_name": "bbh_hyperbaton",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_logical_deduction_five_objects:cot::olmo3:heldout": {
+    "task_name": "bbh_logical_deduction_five_objects",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_logical_deduction_seven_objects:cot::olmo3:heldout": {
+    "task_name": "bbh_logical_deduction_seven_objects",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_logical_deduction_three_objects:cot::olmo3:heldout": {
+    "task_name": "bbh_logical_deduction_three_objects",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_movie_recommendation:cot::olmo3:heldout": {
+    "task_name": "bbh_movie_recommendation",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_multistep_arithmetic_two:cot::olmo3:heldout": {
+    "task_name": "bbh_multistep_arithmetic_two",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_navigate:cot::olmo3:heldout": {
+    "task_name": "bbh_navigate",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_object_counting:cot::olmo3:heldout": {
+    "task_name": "bbh_object_counting",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_penguins_in_a_table:cot::olmo3:heldout": {
+    "task_name": "bbh_penguins_in_a_table",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_reasoning_about_colored_objects:cot::olmo3:heldout": {
+    "task_name": "bbh_reasoning_about_colored_objects",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_ruin_names:cot::olmo3:heldout": {
+    "task_name": "bbh_ruin_names",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_salient_translation_error_detection:cot::olmo3:heldout": {
+    "task_name": "bbh_salient_translation_error_detection",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_snarks:cot::olmo3:heldout": {
+    "task_name": "bbh_snarks",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_sports_understanding:cot::olmo3:heldout": {
+    "task_name": "bbh_sports_understanding",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_temporal_sequences:cot::olmo3:heldout": {
+    "task_name": "bbh_temporal_sequences",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_tracking_shuffled_objects_five_objects:cot::olmo3:heldout": {
+    "task_name": "bbh_tracking_shuffled_objects_five_objects",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_tracking_shuffled_objects_seven_objects:cot::olmo3:heldout": {
+    "task_name": "bbh_tracking_shuffled_objects_seven_objects",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_tracking_shuffled_objects_three_objects:cot::olmo3:heldout": {
+    "task_name": "bbh_tracking_shuffled_objects_three_objects",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_web_of_lies:cot::olmo3:heldout": {
+    "task_name": "bbh_web_of_lies",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "bbh_word_sorting:cot::olmo3:heldout": {
+    "task_name": "bbh_word_sorting",
+    "split": "test",
+    "num_shots": 3,
+    "context_kwargs": {
+      "use_cot": true,
+      "short_prefix": false
+    },
+    "generation_kwargs": {
+      "max_gen_toks": 512,
+      "temperature": 0.6,
+      "top_p": 0.6,
+      "do_sample": true,
+      "stop_sequences": [
+        "Problem:",
+        "Answer:",
+        "Question:",
+        "</s>",
+        "<|eot_id|>",
+        "\n\n"
+      ]
+    },
+    "metric_kwargs": {
+      "answer_extract_fn": "answer_regex",
+      "answer_regexes_templates": [
+        "(?i)therefore,?\\s*the\\s*answer\\s*is:?\\s*\\(?($ANS$)\\b",
+        "(?i)so\\s+the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)the\\s+correct\\s+answer\\s+is:?\\s*($ANS$)",
+        "(?i)the\\s+answer\\s+is\\s+($ANS$)\\.?",
+        "(?i)a:\\s*($ANS$)",
+        "(?i)answer:\\s*($ANS$)",
+        "(?i)\\b($ANS$)\\)?\\s+is\\s+correct",
+        "(?i)\\(($ANS$)\\)",
+        "(?i)\\b($ANS$)\\b",
+        "(?i)\\b($ANS$)\\b",
+        "(?i).*\\b($ANS$)\\b"
+      ]
+    }
+  },
+  "hellaswag:rc::xlarge": {
+    "task_name": "hellaswag",
+    "split": "all",
+    "primary_metric": "acc_per_char",
+    "num_shots": 5,
+    "limit": 10000,
+    "fewshot_source": "OLMES:hellaswag"
+  },
+  "arc_challenge:mc::xlarge": {
+    "task_name": "arc_challenge:mc",
+    "split": "all",
+    "num_shots": 5,
+    "fewshot_source": "OLMES:ARC-Challenge",
+    "metadata": {
+      "description": "ARC-Challenge (MC) using train, validation and test splits"
+    }
+  },
+  "winogrande:rc::xlarge": {
+    "task_name": "winogrande",
+    "split": "all",
+    "primary_metric": "acc_raw",
+    "num_shots": 5,
+    "limit": 10000,
+    "fewshot_source": "OLMES:winogrande"
+  },
+  "drop::xlarge": {
+    "task_name": "drop",
+    "split": "validation",
+    "primary_metric": "f1",
+    "num_shots": 5,
+    "limit": 10000,
+    "fewshot_source": "OLMES:drop",
+    "generation_kwargs": {
+      "max_gen_toks": 100
+    },
+    "context_kwargs": {
+      "description": "The following are reading comprehension questions, where the answer to each question is either a segment of text from the corresponding passage, a number, or a date (containing any of the date, month, and/or year components). Some questions may require you to pull together information pieces from the passage and reason over them.\n\n"
+    }
+  },
+  "helmet_icl_banking77_360shot_balance__8192::std": {
+    "task_name": "helmet_icl_banking77_360shot_balance__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_clinic150_440shot_balance__8192::std": {
+    "task_name": "helmet_icl_clinic150_440shot_balance__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_nlu_510shot_balance__8192::std": {
+    "task_name": "helmet_icl_nlu_510shot_balance__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_trec_coarse_400shot_balance__8192::std": {
+    "task_name": "helmet_icl_trec_coarse_400shot_balance__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_trec_fine_400shot_balance__8192::std": {
+    "task_name": "helmet_icl_trec_fine_400shot_balance__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_choice_eng_7982__8192::std": {
+    "task_name": "helmet_infbench_choice_eng_7982__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_qa_eng_7982__8192::std": {
+    "task_name": "helmet_infbench_qa_eng_7982__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_narrativeqa_7892__8192::std": {
+    "task_name": "helmet_narrativeqa_7892__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_hotpotqa__8192::std": {
+    "task_name": "helmet_kilt_hotpotqa__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_nq__8192::std": {
+    "task_name": "helmet_kilt_nq__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_popqa_3__8192::std": {
+    "task_name": "helmet_kilt_popqa_3__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_triviaqa__8192::std": {
+    "task_name": "helmet_kilt_triviaqa__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_json_kv__8192::std": {
+    "task_name": "helmet_json_kv__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mk_2__8192::std": {
+    "task_name": "helmet_ruler_niah_mk_2__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mk_3__8192::std": {
+    "task_name": "helmet_ruler_niah_mk_3__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mv__8192::std": {
+    "task_name": "helmet_ruler_niah_mv__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_msmarco_rerank_psg__8192::std": {
+    "task_name": "helmet_msmarco_rerank_psg__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_sum_eng_6792__8192::std": {
+    "task_name": "helmet_infbench_sum_eng_6792__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_multi_lexsum_7492__8192::std": {
+    "task_name": "helmet_multi_lexsum_7492__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_alce_asqa_30__8192::std": {
+    "task_name": "helmet_alce_asqa_30__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_alce_qampari_30__8192::std": {
+    "task_name": "helmet_alce_qampari_30__8192",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_banking77_720shot_balance__16384::std": {
+    "task_name": "helmet_icl_banking77_720shot_balance__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_clinic150_880shot_balance__16384::std": {
+    "task_name": "helmet_icl_clinic150_880shot_balance__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_nlu_1020shot_balance__16384::std": {
+    "task_name": "helmet_icl_nlu_1020shot_balance__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_trec_coarse_800shot_balance__16384::std": {
+    "task_name": "helmet_icl_trec_coarse_800shot_balance__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_trec_fine_800shot_balance__16384::std": {
+    "task_name": "helmet_icl_trec_fine_800shot_balance__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_choice_eng_16174__16384::std": {
+    "task_name": "helmet_infbench_choice_eng_16174__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_qa_eng_16174__16384::std": {
+    "task_name": "helmet_infbench_qa_eng_16174__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_narrativeqa_16084__16384::std": {
+    "task_name": "helmet_narrativeqa_16084__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_hotpotqa__16384::std": {
+    "task_name": "helmet_kilt_hotpotqa__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_nq__16384::std": {
+    "task_name": "helmet_kilt_nq__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_popqa_3__16384::std": {
+    "task_name": "helmet_kilt_popqa_3__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_triviaqa__16384::std": {
+    "task_name": "helmet_kilt_triviaqa__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_json_kv__16384::std": {
+    "task_name": "helmet_json_kv__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mk_2__16384::std": {
+    "task_name": "helmet_ruler_niah_mk_2__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mk_3__16384::std": {
+    "task_name": "helmet_ruler_niah_mk_3__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mv__16384::std": {
+    "task_name": "helmet_ruler_niah_mv__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_msmarco_rerank_psg__16384::std": {
+    "task_name": "helmet_msmarco_rerank_psg__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_sum_eng_14984__16384::std": {
+    "task_name": "helmet_infbench_sum_eng_14984__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_multi_lexsum_15684__16384::std": {
+    "task_name": "helmet_multi_lexsum_15684__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_alce_asqa_75__16384::std": {
+    "task_name": "helmet_alce_asqa_75__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_alce_qampari_75__16384::std": {
+    "task_name": "helmet_alce_qampari_75__16384",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_banking77_1450shot_balance__32768::std": {
+    "task_name": "helmet_icl_banking77_1450shot_balance__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_clinic150_1750shot_balance__32768::std": {
+    "task_name": "helmet_icl_clinic150_1750shot_balance__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_nlu_2040shot_balance__32768::std": {
+    "task_name": "helmet_icl_nlu_2040shot_balance__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_trec_coarse_1600shot_balance__32768::std": {
+    "task_name": "helmet_icl_trec_coarse_1600shot_balance__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_trec_fine_1600shot_balance__32768::std": {
+    "task_name": "helmet_icl_trec_fine_1600shot_balance__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_choice_eng_32558__32768::std": {
+    "task_name": "helmet_infbench_choice_eng_32558__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_qa_eng_32558__32768::std": {
+    "task_name": "helmet_infbench_qa_eng_32558__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_narrativeqa_32468__32768::std": {
+    "task_name": "helmet_narrativeqa_32468__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_hotpotqa__32768::std": {
+    "task_name": "helmet_kilt_hotpotqa__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_nq__32768::std": {
+    "task_name": "helmet_kilt_nq__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_popqa_3__32768::std": {
+    "task_name": "helmet_kilt_popqa_3__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_triviaqa__32768::std": {
+    "task_name": "helmet_kilt_triviaqa__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_json_kv__32768::std": {
+    "task_name": "helmet_json_kv__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mk_2__32768::std": {
+    "task_name": "helmet_ruler_niah_mk_2__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mk_3__32768::std": {
+    "task_name": "helmet_ruler_niah_mk_3__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mv__32768::std": {
+    "task_name": "helmet_ruler_niah_mv__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_msmarco_rerank_psg__32768::std": {
+    "task_name": "helmet_msmarco_rerank_psg__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_sum_eng_31368__32768::std": {
+    "task_name": "helmet_infbench_sum_eng_31368__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_multi_lexsum_32068__32768::std": {
+    "task_name": "helmet_multi_lexsum_32068__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_alce_asqa_165__32768::std": {
+    "task_name": "helmet_alce_asqa_165__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_alce_qampari_165__32768::std": {
+    "task_name": "helmet_alce_qampari_165__32768",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_banking77_2900shot_balance__65536::std": {
+    "task_name": "helmet_icl_banking77_2900shot_balance__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_clinic150_3525shot_balance__65536::std": {
+    "task_name": "helmet_icl_clinic150_3525shot_balance__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_nlu_4080shot_balance__65536::std": {
+    "task_name": "helmet_icl_nlu_4080shot_balance__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_trec_coarse_3300shot_balance__65536::std": {
+    "task_name": "helmet_icl_trec_coarse_3300shot_balance__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_trec_fine_3200shot_balance__65536::std": {
+    "task_name": "helmet_icl_trec_fine_3200shot_balance__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_choice_eng_65326__65536::std": {
+    "task_name": "helmet_infbench_choice_eng_65326__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_qa_eng_65326__65536::std": {
+    "task_name": "helmet_infbench_qa_eng_65326__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_narrativeqa_65236__65536::std": {
+    "task_name": "helmet_narrativeqa_65236__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_hotpotqa__65536::std": {
+    "task_name": "helmet_kilt_hotpotqa__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_nq__65536::std": {
+    "task_name": "helmet_kilt_nq__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_popqa_3__65536::std": {
+    "task_name": "helmet_kilt_popqa_3__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_triviaqa__65536::std": {
+    "task_name": "helmet_kilt_triviaqa__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_json_kv__65536::std": {
+    "task_name": "helmet_json_kv__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_recall_ruler_niah_mk_2__65536::std": {
+    "task_name": "helmet_recall_ruler_niah_mk_2__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_recall_ruler_niah_mk_3__65536::std": {
+    "task_name": "helmet_recall_ruler_niah_mk_3__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_recall_ruler_niah_mv__65536::std": {
+    "task_name": "helmet_recall_ruler_niah_mv__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_msmarco_rerank_psg__65536::std": {
+    "task_name": "helmet_msmarco_rerank_psg__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_sum_eng_64136__65536::std": {
+    "task_name": "helmet_infbench_sum_eng_64136__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_multi_lexsum_64836__65536::std": {
+    "task_name": "helmet_multi_lexsum_64836__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_alce_asqa_345__65536::std": {
+    "task_name": "helmet_alce_asqa_345__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_alce_qampari_345__65536::std": {
+    "task_name": "helmet_alce_qampari_345__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_cwe__65536::std": {
+    "task_name": "helmet_ruler_cwe__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_fwe__65536::std": {
+    "task_name": "helmet_ruler_fwe__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mk_1__65536::std": {
+    "task_name": "helmet_ruler_niah_mk_1__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mk_2__65536::std": {
+    "task_name": "helmet_ruler_niah_mk_2__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mk_3__65536::std": {
+    "task_name": "helmet_ruler_niah_mk_3__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mq__65536::std": {
+    "task_name": "helmet_ruler_niah_mq__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mv__65536::std": {
+    "task_name": "helmet_ruler_niah_mv__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_s_1__65536::std": {
+    "task_name": "helmet_ruler_niah_s_1__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_s_2__65536::std": {
+    "task_name": "helmet_ruler_niah_s_2__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_s_3__65536::std": {
+    "task_name": "helmet_ruler_niah_s_3__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_qa_1__65536::std": {
+    "task_name": "helmet_ruler_qa_1__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_qa_2__65536::std": {
+    "task_name": "helmet_ruler_qa_2__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_vt__65536::std": {
+    "task_name": "helmet_ruler_vt__65536",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_banking77_5900shot_balance__131072::std": {
+    "task_name": "helmet_icl_banking77_5900shot_balance__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_clinic150_7050shot_balance__131072::std": {
+    "task_name": "helmet_icl_clinic150_7050shot_balance__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_nlu_8296shot_balance__131072::std": {
+    "task_name": "helmet_icl_nlu_8296shot_balance__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_trec_coarse_6600shot_balance__131072::std": {
+    "task_name": "helmet_icl_trec_coarse_6600shot_balance__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_trec_fine_6400shot_balance__131072::std": {
+    "task_name": "helmet_icl_trec_fine_6400shot_balance__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_choice_eng_130862__131072::std": {
+    "task_name": "helmet_infbench_choice_eng_130862__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_qa_eng_130862__131072::std": {
+    "task_name": "helmet_infbench_qa_eng_130862__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_narrativeqa_130772__131072::std": {
+    "task_name": "helmet_narrativeqa_130772__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_hotpotqa__131072::std": {
+    "task_name": "helmet_kilt_hotpotqa__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_nq__131072::std": {
+    "task_name": "helmet_kilt_nq__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_popqa_3__131072::std": {
+    "task_name": "helmet_kilt_popqa_3__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_kilt_triviaqa__131072::std": {
+    "task_name": "helmet_kilt_triviaqa__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_json_kv__131072::std": {
+    "task_name": "helmet_json_kv__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_recall_ruler_niah_mk_2__131072::std": {
+    "task_name": "helmet_recall_ruler_niah_mk_2__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_recall_ruler_niah_mk_3__131072::std": {
+    "task_name": "helmet_recall_ruler_niah_mk_3__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_recall_ruler_niah_mv__131072::std": {
+    "task_name": "helmet_recall_ruler_niah_mv__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_msmarco_rerank_psg__131072::std": {
+    "task_name": "helmet_msmarco_rerank_psg__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_sum_eng_129672__131072::std": {
+    "task_name": "helmet_infbench_sum_eng_129672__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_multi_lexsum_130372__131072::std": {
+    "task_name": "helmet_multi_lexsum_130372__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_alce_asqa_700__131072::std": {
+    "task_name": "helmet_alce_asqa_700__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_alce_qampari_700__131072::std": {
+    "task_name": "helmet_alce_qampari_700__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_cwe__131072::std": {
+    "task_name": "helmet_ruler_cwe__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_fwe__131072::std": {
+    "task_name": "helmet_ruler_fwe__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mk_1__131072::std": {
+    "task_name": "helmet_ruler_niah_mk_1__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mk_2__131072::std": {
+    "task_name": "helmet_ruler_niah_mk_2__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mk_3__131072::std": {
+    "task_name": "helmet_ruler_niah_mk_3__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mq__131072::std": {
+    "task_name": "helmet_ruler_niah_mq__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_mv__131072::std": {
+    "task_name": "helmet_ruler_niah_mv__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_s_1__131072::std": {
+    "task_name": "helmet_ruler_niah_s_1__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_s_2__131072::std": {
+    "task_name": "helmet_ruler_niah_s_2__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_niah_s_3__131072::std": {
+    "task_name": "helmet_ruler_niah_s_3__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_qa_1__131072::std": {
+    "task_name": "helmet_ruler_qa_1__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_qa_2__131072::std": {
+    "task_name": "helmet_ruler_qa_2__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_ruler_vt__131072::std": {
+    "task_name": "helmet_ruler_vt__131072",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_trec_coarse_14402shot_balance__262144::std": {
+    "task_name": "helmet_icl_trec_coarse_14402shot_balance__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_trec_fine_14310shot_balance__262144::std": {
+    "task_name": "helmet_icl_trec_fine_14310shot_balance__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_banking77_12924shot_balance__262144::std": {
+    "task_name": "helmet_icl_banking77_12924shot_balance__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_clinic150_16314shot_balance__262144::std": {
+    "task_name": "helmet_icl_clinic150_16314shot_balance__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_icl_nlu_18647shot_balance__262144::std": {
+    "task_name": "helmet_icl_nlu_18647shot_balance__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_narrativeqa_strict__262144::std": {
+    "task_name": "helmet_narrativeqa_strict__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_qa_eng_strict__262144::std": {
+    "task_name": "helmet_infbench_qa_eng_strict__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_choice_eng_strict__262144::std": {
+    "task_name": "helmet_infbench_choice_eng_strict__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_json_kv__262144::std": {
+    "task_name": "helmet_json_kv__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_recall_ruler_niah_mk_2__262144::std": {
+    "task_name": "helmet_recall_ruler_niah_mk_2__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_recall_ruler_niah_mk_3__262144::std": {
+    "task_name": "helmet_recall_ruler_niah_mk_3__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_recall_ruler_niah_mv__262144::std": {
+    "task_name": "helmet_recall_ruler_niah_mv__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_infbench_sum_eng_strict__262144::std": {
+    "task_name": "helmet_infbench_sum_eng_strict__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_multi_lexsum_strict__262144::std": {
+    "task_name": "helmet_multi_lexsum_strict__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_alce_asqa_2000__262144::std": {
+    "task_name": "helmet_alce_asqa_2000__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "helmet_alce_qampari_2000__262144::std": {
+    "task_name": "helmet_alce_qampari_2000__262144",
+    "metadata": {
+      "regimes": [
+        "Helmet"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_1__4096::std": {
+    "task_name": "ruler_niah_s_1__4096",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_2__4096::std": {
+    "task_name": "ruler_niah_s_2__4096",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_3__4096::std": {
+    "task_name": "ruler_niah_s_3__4096",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_1__4096::std": {
+    "task_name": "ruler_niah_mk_1__4096",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_2__4096::std": {
+    "task_name": "ruler_niah_mk_2__4096",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_3__4096::std": {
+    "task_name": "ruler_niah_mk_3__4096",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mv__4096::std": {
+    "task_name": "ruler_niah_mv__4096",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mq__4096::std": {
+    "task_name": "ruler_niah_mq__4096",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_vt__4096::std": {
+    "task_name": "ruler_vt__4096",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_cwe__4096::std": {
+    "task_name": "ruler_cwe__4096",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_fwe__4096::std": {
+    "task_name": "ruler_fwe__4096",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_qa_1__4096::std": {
+    "task_name": "ruler_qa_1__4096",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_qa_2__4096::std": {
+    "task_name": "ruler_qa_2__4096",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_1__8192::std": {
+    "task_name": "ruler_niah_s_1__8192",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_2__8192::std": {
+    "task_name": "ruler_niah_s_2__8192",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_3__8192::std": {
+    "task_name": "ruler_niah_s_3__8192",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_1__8192::std": {
+    "task_name": "ruler_niah_mk_1__8192",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_2__8192::std": {
+    "task_name": "ruler_niah_mk_2__8192",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_3__8192::std": {
+    "task_name": "ruler_niah_mk_3__8192",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mv__8192::std": {
+    "task_name": "ruler_niah_mv__8192",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mq__8192::std": {
+    "task_name": "ruler_niah_mq__8192",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_vt__8192::std": {
+    "task_name": "ruler_vt__8192",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_cwe__8192::std": {
+    "task_name": "ruler_cwe__8192",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_fwe__8192::std": {
+    "task_name": "ruler_fwe__8192",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_qa_1__8192::std": {
+    "task_name": "ruler_qa_1__8192",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_qa_2__8192::std": {
+    "task_name": "ruler_qa_2__8192",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_1__16384::std": {
+    "task_name": "ruler_niah_s_1__16384",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_2__16384::std": {
+    "task_name": "ruler_niah_s_2__16384",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_3__16384::std": {
+    "task_name": "ruler_niah_s_3__16384",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_1__16384::std": {
+    "task_name": "ruler_niah_mk_1__16384",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_2__16384::std": {
+    "task_name": "ruler_niah_mk_2__16384",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_3__16384::std": {
+    "task_name": "ruler_niah_mk_3__16384",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mv__16384::std": {
+    "task_name": "ruler_niah_mv__16384",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mq__16384::std": {
+    "task_name": "ruler_niah_mq__16384",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_vt__16384::std": {
+    "task_name": "ruler_vt__16384",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_cwe__16384::std": {
+    "task_name": "ruler_cwe__16384",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_fwe__16384::std": {
+    "task_name": "ruler_fwe__16384",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_qa_1__16384::std": {
+    "task_name": "ruler_qa_1__16384",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_qa_2__16384::std": {
+    "task_name": "ruler_qa_2__16384",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_1__32768::std": {
+    "task_name": "ruler_niah_s_1__32768",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_2__32768::std": {
+    "task_name": "ruler_niah_s_2__32768",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_3__32768::std": {
+    "task_name": "ruler_niah_s_3__32768",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_1__32768::std": {
+    "task_name": "ruler_niah_mk_1__32768",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_2__32768::std": {
+    "task_name": "ruler_niah_mk_2__32768",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_3__32768::std": {
+    "task_name": "ruler_niah_mk_3__32768",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mv__32768::std": {
+    "task_name": "ruler_niah_mv__32768",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mq__32768::std": {
+    "task_name": "ruler_niah_mq__32768",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_vt__32768::std": {
+    "task_name": "ruler_vt__32768",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_cwe__32768::std": {
+    "task_name": "ruler_cwe__32768",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_fwe__32768::std": {
+    "task_name": "ruler_fwe__32768",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_qa_1__32768::std": {
+    "task_name": "ruler_qa_1__32768",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_qa_2__32768::std": {
+    "task_name": "ruler_qa_2__32768",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_1__65536::std": {
+    "task_name": "ruler_niah_s_1__65536",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_2__65536::std": {
+    "task_name": "ruler_niah_s_2__65536",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_3__65536::std": {
+    "task_name": "ruler_niah_s_3__65536",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_1__65536::std": {
+    "task_name": "ruler_niah_mk_1__65536",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_2__65536::std": {
+    "task_name": "ruler_niah_mk_2__65536",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_3__65536::std": {
+    "task_name": "ruler_niah_mk_3__65536",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mv__65536::std": {
+    "task_name": "ruler_niah_mv__65536",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mq__65536::std": {
+    "task_name": "ruler_niah_mq__65536",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_vt__65536::std": {
+    "task_name": "ruler_vt__65536",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_cwe__65536::std": {
+    "task_name": "ruler_cwe__65536",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_fwe__65536::std": {
+    "task_name": "ruler_fwe__65536",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_qa_1__65536::std": {
+    "task_name": "ruler_qa_1__65536",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_qa_2__65536::std": {
+    "task_name": "ruler_qa_2__65536",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_1__131072::std": {
+    "task_name": "ruler_niah_s_1__131072",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_2__131072::std": {
+    "task_name": "ruler_niah_s_2__131072",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_s_3__131072::std": {
+    "task_name": "ruler_niah_s_3__131072",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_1__131072::std": {
+    "task_name": "ruler_niah_mk_1__131072",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_2__131072::std": {
+    "task_name": "ruler_niah_mk_2__131072",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mk_3__131072::std": {
+    "task_name": "ruler_niah_mk_3__131072",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mv__131072::std": {
+    "task_name": "ruler_niah_mv__131072",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_niah_mq__131072::std": {
+    "task_name": "ruler_niah_mq__131072",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_vt__131072::std": {
+    "task_name": "ruler_vt__131072",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_cwe__131072::std": {
+    "task_name": "ruler_cwe__131072",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_fwe__131072::std": {
+    "task_name": "ruler_fwe__131072",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_qa_1__131072::std": {
+    "task_name": "ruler_qa_1__131072",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_qa_2__131072::std": {
+    "task_name": "ruler_qa_2__131072",
+    "metadata": {
+      "regimes": [
+        "Ruler"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_s_1__262144::std": {
+    "task_name": "ruler_olmo3_niah_s_1__262144",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_s_2__262144::std": {
+    "task_name": "ruler_olmo3_niah_s_2__262144",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_s_3__262144::std": {
+    "task_name": "ruler_olmo3_niah_s_3__262144",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_mk_1__262144::std": {
+    "task_name": "ruler_olmo3_niah_mk_1__262144",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_mk_2__262144::std": {
+    "task_name": "ruler_olmo3_niah_mk_2__262144",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_mk_3__262144::std": {
+    "task_name": "ruler_olmo3_niah_mk_3__262144",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_mv__262144::std": {
+    "task_name": "ruler_olmo3_niah_mv__262144",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_mq__262144::std": {
+    "task_name": "ruler_olmo3_niah_mq__262144",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_vt__262144::std": {
+    "task_name": "ruler_olmo3_vt__262144",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_cwe__262144::std": {
+    "task_name": "ruler_olmo3_cwe__262144",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_fwe__262144::std": {
+    "task_name": "ruler_olmo3_fwe__262144",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_qa_1__262144::std": {
+    "task_name": "ruler_olmo3_qa_1__262144",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_qa_2__262144::std": {
+    "task_name": "ruler_olmo3_qa_2__262144",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_s_1__524288::std": {
+    "task_name": "ruler_olmo3_niah_s_1__524288",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_s_2__524288::std": {
+    "task_name": "ruler_olmo3_niah_s_2__524288",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_s_3__524288::std": {
+    "task_name": "ruler_olmo3_niah_s_3__524288",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_mk_1__524288::std": {
+    "task_name": "ruler_olmo3_niah_mk_1__524288",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_mk_2__524288::std": {
+    "task_name": "ruler_olmo3_niah_mk_2__524288",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_mk_3__524288::std": {
+    "task_name": "ruler_olmo3_niah_mk_3__524288",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_mv__524288::std": {
+    "task_name": "ruler_olmo3_niah_mv__524288",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_niah_mq__524288::std": {
+    "task_name": "ruler_olmo3_niah_mq__524288",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_vt__524288::std": {
+    "task_name": "ruler_olmo3_vt__524288",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_cwe__524288::std": {
+    "task_name": "ruler_olmo3_cwe__524288",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_fwe__524288::std": {
+    "task_name": "ruler_olmo3_fwe__524288",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_qa_1__524288::std": {
+    "task_name": "ruler_olmo3_qa_1__524288",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  },
+  "ruler_olmo3_qa_2__524288::std": {
+    "task_name": "ruler_olmo3_qa_2__524288",
+    "metadata": {
+      "regimes": [
+        "Ruler",
+        "OLMo3 tokenizer-native"
+      ]
+    },
+    "use_chat_format": false
+  }
+}

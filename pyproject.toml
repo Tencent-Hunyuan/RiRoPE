@@ -1,0 +1,102 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "rirope"
+version = "0.1.0"
+description = "RiRoPE paper training and OLMES evaluation"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "transformers==5.2.0",
+    "torch>=2.8,<2.10",
+    "triton==3.5.1",
+    "nvidia-cutlass-dsl==4.6.2",
+    "quack-kernels==0.6.4",
+]
+[tool.setuptools.packages.find]
+include = ["focus*", "model*", "train*", "evaluation*", "scripts*"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+# A single environment for both training and OLMES evaluation.
+[tool.pixi.workspace]
+name = "rirope"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[tool.pixi.dependencies]
+python = "3.11.*"
+numpy = "==2.4.1"
+packaging = "==25.0"
+setuptools = "==80.10.2"
+# Conda otherwise selects dateutil 4, which conflicts with botocore.
+python-dateutil = ">=2.9,<3"
+# VeOmni imports multimedia helpers even for plaintext training. Conda supplies
+# their native libraries as well, so no system FFmpeg installation is needed.
+av = ">=14.3,<15"
+librosa = "==0.11.0"
+
+[tool.pixi.pypi-options]
+index-url = "https://pypi.org/simple"
+extra-index-urls = ["https://download.pytorch.org/whl/cu129"]
+index-strategy = "unsafe-best-match"
+no-build-isolation = ["flash-attn"]
+
+[tool.pixi.pypi-dependencies]
+rirope = { path = ".", editable = true }
+rirope-olmes = { path = "third_party/olmes", editable = true }
+torch = "==2.9.1+cu129"
+torchvision = "==0.24.1+cu129"
+transformers = "==5.2.0"
+# Plain VeOmni plus the required dense-model kernels avoids the unrelated
+# veomni[gpu] MoE extras and their conflicting Quack pin.
+veomni = "==0.1.11"
+datasets = "==2.21.0"
+lm-eval = "==0.4.3"
+liger-kernel = "==0.8.0"
+flash-attn = "==2.8.3.post1"
+torchdata = "==0.11.0"
+torchcodec = "==0.8.1"
+triton = "==3.5.1"
+nvidia-cutlass-dsl = "==4.6.2"
+quack-kernels = "==0.6.4"
+apache-tvm-ffi = "==0.1.12"
+cuda-python = "==12.9.1"
+cuda-bindings = "==12.9.7"
+accelerate = "==1.14.0"
+tokenizers = "==0.22.2"
+safetensors = "==0.8.0"
+pyarrow = "==24.0.0"
+einops = "==0.8.2"
+omegaconf = "==2.4.0.dev3"
+antlr4-python3-runtime = "==4.11.0"
+nltk = "==3.8.1"
+litellm = "==1.96.0"
+openai = "==2.53.0"
+peft = "==0.20.0"
+pytrec-eval-terrier = "==0.5.10"
+tree-sitter = "==0.25.0"
+tree-sitter-python = "==0.25.0"
+boto3 = "*"
+smart-open = "*"
+tenacity = "*"
+cloudpickle = "*"
+rouge-score = "*"
+sentencepiece = "*"
+ninja = "==1.13.2"
+wheel = "==0.48.0"
+pytest = "==9.1.1"
+
+[tool.pixi.activation]
+scripts = ["scripts/activate.sh"]
+
+[tool.pixi.activation.env]
+PYTHONNOUSERSITE = "1"
+TOKENIZERS_PARALLELISM = "false"
+LITELLM_LOCAL_MODEL_COST_MAP = "True"
+
+[tool.pixi.tasks]
+check = "python scripts/check_environment.py"
+train = "bash scripts/train.sh"
+eval = "bash scripts/eval.sh"
+test = "bash scripts/test.sh"

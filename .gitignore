@@ -1,0 +1,14 @@
+.pixi/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.cache/
+outputs/
+checkpoints/
+*.safetensors
+*.bin
+*.distcp
+.env
+build/
+dist/

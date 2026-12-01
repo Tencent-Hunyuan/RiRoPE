@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "rirope-olmes"
+version = "0.1.0"
+license = {file = "LICENSE"}
+requires-python = ">=3.11,<3.12"
+[tool.setuptools.packages.find]
+include = ["oe_eval*"]
+[tool.setuptools.package-data]
+oe_eval = ["configs/*.json", "dependencies/HELMET/prompts/*.json"]
