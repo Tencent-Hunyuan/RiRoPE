@@ -15,6 +15,12 @@
 
 This repository provides the OLMo-3 training recipes, standalone Hugging Face inference, fused SM90 sparse-attention kernels (`focus/`), and frozen OLMES evaluation harness (`third_party/olmes/`) used in the [paper](https://arxiv.org/abs/2611.37952). For module-level design and data flow details, see [docs/architecture.md](docs/architecture.md).
 
+## TODO
+
+- [ ] add MLA kernels and corresponding experiments
+- [ ] setup small-scale experiments for speedrun or pilot experiments
+- [ ] upload checkpoint to HF and link it here
+
 ## Main Results
 
 Stage-3 OLMo-3-7B models (64K continued pretraining on 50B tokens), evaluated in-range (4K–64K) and beyond the training length (128K–512K) without further training or positional retuning:
